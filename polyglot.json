@@ -1,0 +1,13 @@
+{
+  "_doc": "H-01 layer map. rhythm/ is the Oya Go service. src/time is in that same Go layer, and sacred_time.jl is the recorded exception so the Julia reference can stay. The checker skips an exception only when the path matches exactly.",
+  "layers": {
+    "rhythm": "Ọya",
+    "src/time": "Ọya"
+  },
+  "exceptions": [
+    {
+      "path": "src/time/sacred_time.jl",
+      "reason": "Reference calendar for the block780000 clock. Stays Julia beside the Go rhythm service (R-Koodu-01). Not recoded, and it does not choose the Sabbath canon."
+    }
+  ]
+}
