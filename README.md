@@ -40,8 +40,9 @@ ritual-codex/
 │                                 (49-facet grids + 20 Sacred 7s + all daily rituals)
 ├── json/                       # Machine-readable daily resonance files
 │   ├── sunday.json … saturday.json
+├── rhythm/                     # Go rhythm service: labeled clocks, gates, unsigned Nostr
 ├── src/                        # Julia (Ọ̀ṢỌ́VM-native) sacred time system
-│   ├── time/sacred_time.jl     #   BTC anchoring, 5-layer Òrìṣà, ritual gates
+│   ├── time/sacred_time.jl     #   Reference calendar (block 780000). Stays Julia
 │   ├── calendar/spiral_calendar.jl  # 13-moon year, Jubilee, almanac generation
 │   └── bridge/organism_integration.jl  # Organism-core event bridge
 ├── data/
